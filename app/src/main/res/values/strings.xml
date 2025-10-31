@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">tmb</string>
+    <string name="hint_edad">Ingrese la edad</string>
+    <string name="hint_pesoi">Ingrese el peso en kg</string>
+    <string name="hint_altura">Ingrese la altura en centímetros</string>
+    <string name="btn_clacular">Calcular</string>
+</resources>
